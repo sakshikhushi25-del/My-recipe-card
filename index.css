@@ -1,0 +1,82 @@
+header {
+    color: blue;
+    text-align: center;
+}
+h1 {
+    background-color: rgb(211, 96, 196);
+}
+h2 {
+    color: brown;
+}
+img {
+    border: 2px solid black;
+    justify-content: center;
+    box-shadow: 04 15px black;
+
+}
+div {
+    height: auto;
+    width: 1000;
+    background-color: rgb(133, 154, 235);
+    border: 2px solid black;
+    display: inline-block;
+    flex-direction: row;
+    justify-content: center;
+    position: static;
+}
+h3 {
+    text-align: center;
+} 
+ img:hover{
+           transform: scale(1.02);
+           box-shadow: 0 8px 25px;
+}
+li:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px;
+}
+h1:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px;
+}
+h2:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px;
+}
+h3:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px;
+}
+h4:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px;
+}
+p:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px;
+}
+pre:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px;
+}
+body {
+    background-color: rgb(84, 243, 92);
+}
+#box1 {
+    margin-right: 9px;
+    padding: 4px;
+}
+#box2 {
+    margin-right: 9px;
+    padding: 4px;
+}
+#box3 {
+    padding: 4px;
+}
+div:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px;
+}
+p {
+    color: deeppink;
+}
